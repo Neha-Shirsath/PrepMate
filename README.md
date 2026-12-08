@@ -1,5 +1,7 @@
 # PrepMate — AI-Powered Mock Interview Platform
 
+Live :  https://interviewq-three.vercel.app/
+
 > **Practice interviews tailored to your exact resume, target role, and company — with real-time AI questions, voice dictation, and hiring-bar feedback.**
 
 PrepMate is an end-to-end AI mock interview platform built with **React 19**, **Node.js/Express**, **Supabase (PostgreSQL & Google OAuth)**, and **Groq Cloud LLMs (`openai/gpt-oss-120b`)**. It extracts your experience and tech stack from your uploaded PDF resume, generates adaptive questions in either **Technical** or **HR Behavioral** modes, simulates a real interview session with voice synthesis and speech recognition, and produces an evaluation report with scoring and 10/10 model answers.
