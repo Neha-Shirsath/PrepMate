@@ -105,5 +105,6 @@ Set "shouldContinue" to false ONLY when the interview should end (after ~15 ques
 `.trim();
 }
 
+
 export const TECHNICAL_START_MESSAGE =
   'Please begin the technical interview. Ask your first question. Remember to respond ONLY with valid JSON.';
